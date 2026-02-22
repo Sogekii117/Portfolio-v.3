@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rhogie Buello - Aspiring Web Developer. View my portfolio and projects built with HTML and CSS.">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <title>Rhogie Buello | Aspiring Web Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" aria-label="Main-navigation">
+        <div class="nav-container">
+           <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+           </ul>
+        <button id="lm-toggle">
+            <i class="fa-solid fa-moon dark"></i> 
+            <i class="fa-solid fa-sun light"></i>
+        </button> <!--Light mode toggle-->
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <div class="hero-image">
+                <img src="images/Formal_picture.png" 
+                     class="profile normal">
+            
+                <img src="images/Formal_picture_wacky.png" 
+                     class="profile wacky">
+            
+                <img src="images/Formal_picture_asleep.png" 
+                     class="profile asleep">
+            </div>
+            <div class="hero-text">
+                <h1>Rhogie Buello</h1>
+                <p class="tagline">Aspiring Web Developer</p>
+                <p class="hero-description">Building the web one line of code at a time. Currently focused on mastering HTML & CSS fundamentals.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+        </div>
+        
+    </header>
+    <main class="container">
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                Hi! I'm Rhogie, an IT student and aspiring web developer. I’m currently focused on building
+                a strong foundation in HTML and CSS. Instead of rushing into frameworks, I’m learning the
+                fundamentals by building real projects — starting with this portfolio.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML - Semantic structure, accessibility basics</li>
+                <li>CSS - box model, flexbox, basic layout</li>
+                <li>Git & Github - version control fundamentals</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <article>
+                <h3>Personal Web Portfolio</h3>
+                <p>This personal Web Portfolio is the starting point of my learning
+                this is where all my future projects will be placed, this is also the first to see
+                my progress until I become a real web developer.</p>
+            </article>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <ul>
+                <li><a href="https://www.facebook.com/rhogiecompetente.buello" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                <li><a href="https://www.instagram.com/sogekii_/" target="_blank" rel="nooperner">Instagram</a></li>
+                <li><a href="mailto:buello351@gmail.com">Email</a></li>   
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Rhogie Buello</p>
+    </footer>
+    <script src="script.js" defer></script>
+</body>
+</html>
